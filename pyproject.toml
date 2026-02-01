@@ -1,0 +1,11 @@
+[project]
+name = "srt-to-speech"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "edge-tts>=7.2.7",
+    "pydub>=0.25.1",
+    "pysrt>=1.1.2",
+]
